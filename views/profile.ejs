@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Профиль</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <h1>Мой профиль</h1>
+  <div>
+    <img src="/uploads/<%= user.avatar %>" alt="Аватар" width="150" style="border-radius: 50%;">
+    <p><strong>Имя:</strong> <%= user.name %></p>
+    <p><strong>Email:</strong> <%= user.email %></p>
+    <a href="/edit">Редактировать профиль</a>
+  </div>
+</body>
+</html>
